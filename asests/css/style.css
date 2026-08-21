@@ -1,0 +1,93 @@
+* {
+    padding: 0;
+    margin: 0;
+    box-sizing: border-box;
+    outline: none;
+    scroll-behavior: smooth;
+}
+
+body {
+    background: url(/asests/img/images.jpg) no-repeat;
+    background-size: cover;
+    /* overflow: hidden; */
+}
+
+
+.main_containor {
+
+    display: flex;
+    flex-direction: column;
+    align-items: center;
+    margin-top: 2rem;
+}
+
+/* باکس ویدیو */
+.video_box {
+    width: 80%;
+    height: 45vh;
+    border-radius: 2rem;
+    overflow: hidden;
+    outline: 0.3rem dashed gray;
+    outline-offset: 0.5rem;
+    position: relative;
+}
+
+.video_box video {
+    width: 100%;
+    height: 100%;
+    object-fit: cover;
+}
+
+.btn_video {
+    position: absolute;
+    right: 0;
+    left: 0;
+    margin: auto;
+    width: 10rem;
+    border-radius: 0.5rem;
+    font-size: 1rem;
+    padding: 1rem 2rem;
+    box-shadow: 0 0 1rem black;
+    bottom: 3rem;
+}
+
+/* باکس موزیک */
+.music_item {
+    display: flex;
+    flex-direction: column;
+    align-items: center;
+    justify-content: center;
+    margin-top: 2rem;
+    gap: 1rem;
+}
+
+.music_box {
+    display: flex;
+    gap: 1rem;
+    margin-bottom: 0rem;
+}
+
+.music_item img {
+    width: 5rem;
+    height: 5rem;
+    border-radius: 100%;
+    object-fit: cover;
+    box-shadow: 0 0 1rem black;
+}
+
+/* responsive */
+@media (max-width:768px) {
+    .video_box {
+        height: 25vh;
+    }
+
+    .music_box {
+        flex-direction: column;
+        margin-bottom: 1rem
+    }
+
+    .btn_video{
+        font-size: 10px;
+        padding: 0.5rem 1rem;
+    }
+}
